@@ -13,13 +13,13 @@ Multi-phase project starting from basic sensor monitoring to secure cloud-connec
 - Cloud Development (AWS/Azure)
 - Formal Documentation (SRD, SDD, Test plans)
 
-##Hardware
+## Hardware
 - ESP32-WROOM-32E
 - DHT22 Temperature/Humidity Sensor
 - 0.96" OLED Display (128x64, I2C) 
 - [Phase 2+] BMP280, PIR Motion Sensor
 
-##Project Phases
+## Project Phases
 
 ### Phase 1: Local Sensor Display - Current
 - Read DHT22 Sensor
